@@ -1,0 +1,23 @@
+@use "valables"as varb;
+
+@function theme-color($key){
+    @if $them ==light
+    {
+        @return map-get($light-them ,  $key );
+
+    }
+    @else{
+        @return map-get($dark-them , $key );
+
+    }
+}
+
+@function color-shade($color , $percentage) {
+    @if $them ==light {
+        @return darken($color, $percentage); 
+    }
+
+    @else{
+        @return lighten($color, $percentage);
+    }
+}

@@ -1,0 +1,21 @@
+#left-side{
+    width: $width;
+    background-color:$ls-bg;
+    margin-left: $header-m-rl;
+    padding-bottom: $first-s-p-b;
+    padding-top: $first-s-p-t;
+    a{
+        color: theme-color(text);
+
+        @include transition(all);
+        
+        &:hover{
+            color:color-shade(theme-color(bg),45%);
+        }
+    }
+}
+.side-bar{
+    margin: $header-p;
+    font-size: $side-f-s;
+    text-decoration: $tex-d;
+}

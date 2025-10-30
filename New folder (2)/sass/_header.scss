@@ -1,0 +1,12 @@
+@import 'theme-color';
+header{
+    font-size: $header-f-s;
+    background-color: $header-bg;
+    color: $header-f-c;
+    text-align: $cen;
+    margin-top: $header-m-t;
+    margin-left: $header-m-rl;
+    margin-right: $header-m-rl;
+    padding-top: $header-p;
+    padding-bottom: $header-p;
+}

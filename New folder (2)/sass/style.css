@@ -1,0 +1,46 @@
+header {
+  font-size: 25px;
+  background-color: rgb(61, 61, 61);
+  color: white;
+  text-align: center;
+  margin-top: -35px;
+  margin-left: -8px;
+  margin-right: -8px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  background-color: rgb(61, 61, 61);
+  padding-top: 25px;
+  padding-bottom: 25px;
+  margin-left: -8px;
+  margin-right: -8px;
+  color: white;
+}
+
+#left-side {
+  width: 40%;
+  background-color: rgb(189, 189, 189);
+  margin-left: -8px;
+  padding-bottom: 10%;
+  padding-top: 10px;
+}
+
+.side-bar {
+  margin: 20px;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+#right-side {
+  padding-left: 10px;
+  background-color: gray;
+  margin-right: -8px;
+  width: 62%;
+}
+
+main {
+  display: flex;
+}/*# sourceMappingURL=style.css.map */
